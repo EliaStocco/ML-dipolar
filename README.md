@@ -1,11 +1,13 @@
 # Datasets
 
-This repository contains the datasets used in the research paper:  
-[arXiv:2502.02413](https://arxiv.org/abs/2502.02413).
+This repository contains the datasets used in this research paper: 
+- paper: [Electric-field driven nuclear dynamics of liquids and solids from a multi-valued machine-learned dipolar model
+](https://www.nature.com/articles/s41524-025-01751-x)
+- preprint: [arXiv:2502.02413](https://arxiv.org/abs/2502.02413).
 
 The used `MACE` branch is: https://github.com/EliaStocco/mace/tree/elia
 
-If you use any of these datasets or the provided, please cite this preprint:
+If you use any of these datasets or the provided code, please cite this preprint:
 
 ```text
 @misc{stocco2025electricfielddrivennucleardynamics,
